@@ -8,6 +8,16 @@ Wrap feathers-client.authentication so it works transparently with Redux, as wel
 - Integrate with `react-router` and `react-router-redux`.
 - Use popular Redux, React-Router authentication and authorization packages for React routing.
 
+## Installing from GitHub
+
+This package is installed from its GitHub tag, not from npm:
+
+```json
+"@revmob/feathers-reduxify-authentication": "https://codeload.github.com/revmobgithub/feathers-reduxify-authentication/tar.gz/refs/tags/v1.1.0"
+```
+
+GitHub delivers the committed files as they are, so the compiled `lib/` is versioned. After changing `src/`, run `npm run build`, commit `lib/` and create a new tag.
+
 ## Code Examples
 
 - [What we want to be able to do](#todo)
